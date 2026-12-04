@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEBUGLY · 网页调试台</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d1110'/><text x='16' y='23' font-size='18' text-anchor='middle' fill='%2300ff88' font-family='monospace'>&gt;_</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="term">
+  <header><div class="dots"><i></i><i></i><i></i></div><span>debugly — terminal</span></header>
+  <div class="body">
+    <div class="sidebar">
+      <div class="sh">COMMANDS</div>
+      <button class="on" data-c="ua">parse user-agent</button>
+      <button data-c="headers">http headers</button>
+      <button data-c="color">color convert</button>
+      <button data-c="hash">quick hash</button>
+      <button data-c="json">json lint</button>
+    </div>
+    <main class="screen">
+      <div class="line prompt">$ <span id="cmdline">parse user-agent</span><span class="cursor">_</span></div>
+      <div id="content"></div>
+    </main>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
