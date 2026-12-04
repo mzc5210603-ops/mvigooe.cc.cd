@@ -1,0 +1,27 @@
+/* DEBUGLY · 终端绿+黑 · 命令行 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0d0c;padding:24px;font-family:ui-monospace,"SF Mono",Consolas,monospace;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.term{width:100%;max-width:1000px;height:calc(100vh - 48px);min-height:560px;background:#0d1210;border:1px solid #1e3a2c;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 40px rgba(0,255,136,.05);display:flex;flex-direction:column}
+.term header{display:flex;align-items:center;gap:14px;padding:13px 18px;background:#151c18;border-bottom:1px solid #1e3a2c;color:#5a7a68;font-size:11px}
+.dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;display:block;background:#2a3a30}.dots i:nth-child(1){background:#ff5f56}.dots i:nth-child(2){background:#ffbd2e}.dots i:nth-child(3){background:#27c93f}
+.body{flex:1;display:flex;min-height:0}
+.sidebar{width:210px;background:#101613;border-right:1px solid #1e3a2c;padding:16px 0;flex-shrink:0}
+.sh{font-size:9px;letter-spacing:2px;color:#3a6a4c;padding:0 18px 12px;border-bottom:1px solid #1a2a21;margin-bottom:8px}
+.sidebar button{display:block;width:100%;background:none;border:0;color:#5a8a6c;text-align:left;padding:10px 18px;font-family:ui-monospace,monospace;font-size:11px;cursor:pointer;border-left:2px solid transparent}
+.sidebar button:hover{color:#00ff88;background:#131c17}
+.sidebar button.on{color:#00ff88;border-left-color:#00ff88;background:#131c17}
+.screen{flex:1;padding:20px;overflow-y:auto}
+.line{margin-bottom:8px}
+.prompt{color:#00ff88}
+.cursor{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.field{margin:18px 0}
+.field label{display:block;font-size:10px;color:#4a7a5c;margin-bottom:8px}
+.field input,.field textarea,.field select{width:100%;background:#080c0a;border:1px solid #1e3a2c;color:#00ff88;padding:11px 13px;font-family:ui-monospace,monospace;font-size:12px;border-radius:4px;outline:none;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:#00ff88}
+.btn{background:transparent;border:1px solid #00ff88;color:#00ff88;padding:9px 18px;font-family:ui-monospace,monospace;font-size:11px;border-radius:4px;cursor:pointer;margin:6px 8px 6px 0}
+.btn:hover{background:#00ff88;color:#081008}
+.out{background:#080c0a;border:1px solid #1e3a2c;border-radius:4px;padding:14px;color:#8fbf9f;font-size:11px;line-height:1.8;white-space:pre-wrap;word-break:break-all;min-height:60px;margin-top:12px}
+.out .k{color:#00ff88}.out .v{color:#c8e8d2}
+.msg{color:#5a8a6c;font-size:11px;line-height:1.9;margin:10px 0}
+@media(max-width:700px){.sidebar{width:100%;display:flex;flex-wrap:wrap;padding:8px}.sh{display:none}.sidebar button{width:auto;padding:8px 12px;font-size:10px}.body{flex-direction:column}.term{height:auto;min-height:calc(100vh - 48px)}}
